@@ -21,8 +21,8 @@ const canvas = document.querySelector("canvas.webgl") as HTMLCanvasElement;
 const scene = new THREE.Scene();
 
 // Add axes helper
-const axesHelper = new THREE.AxesHelper(10); // 5 is the size, adjust as needed
-scene.add(axesHelper);
+// const axesHelper = new THREE.AxesHelper(10); // 5 is the size, adjust as needed
+// scene.add(axesHelper);
 
 /**
  * Sky
